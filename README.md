@@ -47,8 +47,8 @@ SPEC、SYSTEM_STATUS、DECISIONS、BACKLOG 在本模板是空白格式，`docs/p
 1. 複製 AGENTS.md、CLAUDE.md、docs/ 與需要的平台設定目錄到新專案。已有同名文件時先整合內容，不直接覆蓋。
 2. 保留 docs/agents/、MODEL_ROUTING.md、TASK_SIZING.md 與 docs/plans/README.md。SPEC、SYSTEM_STATUS、DECISIONS、BACKLOG 是空白格式，直接填新專案自己的內容。把本 README 換成新專案的說明，並刪除 AGENTS.md 開頭指向「維護本模板」的那一行。
 3. PM 填入技術棧、啟動方式、測試指令，並確認平台實際支援哪些模型與 subagent 能力。第一個需要保存資料的需求開工前，PM 向使用者確認資料庫與預設存法，記入 SPEC「資料儲存」。
-4. 需求討論 → 規劃書（回覆只列重點與問題）→ 使用者確認 → 同一工作分支落實 SPEC、文件與派工 → RD 實作／自測 + Test Writer 撰寫測試 → 整合 → 全新 Reviewer → PM 另開全新 Tester → 更新 SPEC／SYSTEM_STATUS、開 PR → 使用者 merge。
-5. 一需求一分支一 PR；不先開獨立 docs PR。未合併工作以該分支文件與 PR 為準，已合併現況以 main 為準。
+4. 需求討論 → 規劃書（回覆只列重點與問題）→ 使用者確認 → 在任務的工作分支落實 SPEC、文件與派工 → RD 實作／自測 + Test Writer 撰寫測試 → 整合 → 全新 Reviewer → PM 另開全新 Tester → 更新 SPEC／SYSTEM_STATUS、開 PR → 使用者 merge。
+5. 一任務一分支一 PR（需求沒拆任務時就是一需求一分支一 PR）；不先開獨立 docs PR。未合併工作以該分支文件與 PR 為準，已合併現況以 main 為準。
 
 ### Claude Code
 
