@@ -1,6 +1,6 @@
 # AI PM Workflow
 
-供 **Codex / GPT 與 Claude Code** 使用的 PM 主導協作模板：PM 與使用者對齊需求，按任務指派合適的 RD，再由獨立 Reviewer 與 Tester 驗收，最後開一個 PR，由使用者合併。
+供 **Codex / GPT 與 Claude Code** 使用的 PM 主導協作模板：PM 與使用者對齊需求，按任務指派合適的 RD，再由獨立 Reviewer 與 Tester 驗收，每個任務開一個 PR，由使用者合併。
 
 共用流程全部維護在 [AGENTS.md](AGENTS.md)。`CLAUDE.md` 只保留 `@AGENTS.md` 相容入口，沒有第二份規則。各平台 agent 檔只保留模型、能力設定及角色文件引用。
 
@@ -68,8 +68,8 @@ ChatGPT Work 與其他 hosted runtime 不一定載入本機 Codex 角色檔；�
 
 本 repository 是給人 clone 的流程模板。維護它時不走 AGENTS.md 的完整八階段，改用下列簡化流程；由模板衍生的專案不適用。
 
-1. 與使用者討論要改什麼，取得使用者明確確認；PM 提出的問題與判斷要使用者逐條答覆。使用者確認討論結論前不 commit；確認後 PM 可以邊改邊 commit 到工作分支，討論結論寫在 commit 訊息與 PR 描述，避免對話中斷後遺失。
-2. PM 從最新 main 切工作分支，直接修改文件與設定。不寫規劃書，不派 Test Writer 與 Tester。
+1. 與使用者討論要改什麼，取得使用者明確確認；PM 提出的問題與判斷要使用者逐條答覆。使用者確認討論結論前不 commit。
+2. PM 從最新 main 切工作分支，直接修改文件與設定，可以邊改邊 commit，討論結論寫在 commit 訊息與 PR 描述，避免對話中斷後遺失。不寫規劃書，不派 Test Writer 與 Tester。
 3. PM 自行檢查：兩平台設定檔可解析、角色與模型對照一致、Markdown 連結有效、沒有殘留已被推翻的舊說法、`git diff --check`。
 4. PM 把討論結論整理成清單，交一位全新的 Reviewer：核對改動是否符合討論結論、規則之間有無矛盾，並檢查討論結論本身有沒有問題。🔴 由 PM 修正後交新的 Reviewer 複核，最多退回五次，超過就停下來回報使用者。
 5. 開一個 PR，描述寫明討論結論、改了什麼、為什麼、檢查與審查結果；由使用者合併。
