@@ -65,7 +65,7 @@ RD、Test Writer、Reviewer 與 Tester 都是乾淨的上下文、**看不到我
      簡短回報後依既有授權繼續，不重複要求開工確認；不要憑印象接續。
 - **上下文壓縮(compact)時,必須保留**:目前所在階段、進行中的 plan 路徑與目前任務(T 編號)、
   plan 各任務的狀態、我是否已說過「確認/開工」、Reviewer 與 Tester 各自已退回幾次(含退回 Test Writer 與 PM 自行修文件的次數)、併入後檢查的退回次數、
-  RD / Test Writer / Reviewer / Tester 最近一次回報的結論。
+  RD / Test Writer / Reviewer / Tester 最近一次回報的結論、最近一次向我呈現的規劃書是哪一版(第幾次提出,以及當時列出的重點與仍待我決定的事項;用來依階段 2「之後只列差異」比對)。
 
 ## 任務分類與文件責任
 
